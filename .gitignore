@@ -1,0 +1,43 @@
+# Rust 项目通用忽略规则
+# 编译生成的目标目录
+/target/
+
+# 编辑器/IDE 相关文件
+# VS Code
+/.vscode/
+# IntelliJ / CLion
+/.idea/
+*.iml
+*.iws
+*.ipr
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+# Vim
+*.swp
+*.swo
+*~
+# Emacs
+*~
+\#*#
+.#*
+
+# 系统生成的文件
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Rust 项目特定文件
+# Cargo 生成的锁文件（可选：如果是库项目通常保留，二进制项目可忽略）
+# /Cargo.lock
+# 临时文件、日志
+*.log
+*.tmp
+
+# 本项目生成的结果文件（根据你的目录结构添加）
+sim_result.html
